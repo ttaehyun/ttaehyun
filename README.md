@@ -83,10 +83,8 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <a href="https://github.com/ttaehyun">
-    <img height="165em" src="https://github-readme-stats.vercel.app/api?username=ttaehyun&show_icons=true&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8&border_color=334155" alt="Taehyun's GitHub Stats" />
-  </a>
-  <a href="https://github.com/ttaehyun">
-    <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ttaehyun&layout=compact&theme=transparent&title_color=38BDF8&text_color=94A3B8&border_color=334155" alt="Top Languages" />
-  </a>
+  <img src="./profile-summary-card-output/transparent/0-profile-details.svg" alt="Profile Details" />
+  <br />
+  <img src="./profile-summary-card-output/transparent/3-stats.svg" alt="GitHub Stats" />
+  <img src="./profile-summary-card-output/transparent/1-repos-per-language.svg" alt="Repos Per Language" />
 </div>
